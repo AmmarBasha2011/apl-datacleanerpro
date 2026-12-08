@@ -1,0 +1,20 @@
+{
+  "name": "datacleanerpro",
+  "package": "datacleanerpro",
+  "version": "1.0.0",
+  "title": "مكتبة datacleanerpro — مكتبة datacleanerpro للغة APL للغة APL",
+  "description": "مكتبة datacleanerpro للغة APL. كلمات عربية للغة APL تلف حزمة datacleanerpro.",
+  "entry": "datacleanerpro_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datacleanerpro"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datacleanerpro"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datacleanerpro"
+}
