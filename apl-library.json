@@ -3,7 +3,7 @@
  "package": "datacleanerpro",
  "version": "1.0.0",
  "title": "مكتبة datacleanerpro للغة APL",
- "description": "مكتبة datacleanerpro للغة APL. كلمات عربية للغة APL تلف حزمة datacleanerpro.",
+ "description": "تنظيف ملفات CSV بأسماء عربية: حذف الأعمدة وإزالة التكرار.",
  "entry": "datacleanerpro_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
